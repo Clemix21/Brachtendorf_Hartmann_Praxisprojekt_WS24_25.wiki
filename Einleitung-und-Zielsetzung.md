@@ -1,2 +1,2 @@
-# 1. Einleitung und Zielsetzung
+# Einleitung und Zielsetzung
 Ziel dieses Projektes ist die Implementierung einer Echtzeit-Posenerkennung mit Keypoint-Rendering in einer mobilen Anwendung. Durch den Einsatz von TensorFlow und der Pose-Detection-Bibliothek in Kombination mit expo-camera wird eine Pose-Detektion realisiert, die den Körper in 2D-Koordinaten auf dem Bildschirm darstellen kann. Dies ermöglicht eine mobile Anwendung zur Erkennung und Visualisierung menschlicher Posen.
