@@ -1,4 +1,4 @@
-# 4. Implementierte Funktionen
+# Implementierte Funktionen
 ## A) Kamera- und Modellinitialisierung
 Kamera-Zugriff: expo-camera initialisiert die Kamera und fragt beim Benutzer um Erlaubnis.
 Model-Load: @tensorflow/tfjs-core wird bereitgestellt, und das MoveNet-Modell wird mit poseDetection.createDetector geladen.
