@@ -1,4 +1,4 @@
-# 3. Meilensteine
+# Meilensteine
 | Meilenstein                                  | Beschreibung                                                                 |
 |----------------------------------------------|-----------------------------------------------------------------------------|
 | Initiale Setup                               | Implementierung der Basisstruktur mit Kamera- und GLView-Setup              |
